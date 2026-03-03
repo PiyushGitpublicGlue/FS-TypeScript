@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 let firstName = "Piyush";
 const lastName = "Saxena";
 let age = 56;
@@ -25,4 +23,5 @@ let emp = {
     age: 88
 };
 console.log(emp);
+export {};
 //# sourceMappingURL=file4.js.map

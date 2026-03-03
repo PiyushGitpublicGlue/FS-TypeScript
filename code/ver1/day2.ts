@@ -33,3 +33,4 @@ function f2():stringORnumberORboolean{
 
 type stringORundifined = string|undefined
 let a5C:stringORundifined = undefined
+

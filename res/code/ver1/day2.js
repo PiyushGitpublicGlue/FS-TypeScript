@@ -1,6 +1,4 @@
-"use strict";
 //tuple
-Object.defineProperty(exports, "__esModule", { value: true });
 const markS = [444, "Piyush"];
 console.log(markS[0]);
 //any
@@ -21,4 +19,5 @@ function f2() {
     return "Piyush";
 }
 let a5C = undefined;
+export {};
 //# sourceMappingURL=day2.js.map
