@@ -42,9 +42,8 @@
     "moduleDetection": "force",
     "skipLibCheck": true,
   },
-  /*
+  
   "include": [
-    "./code/ver1"
+    "./code/day5/day5_oops.ts"
   ]
-  */
 }
