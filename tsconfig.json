@@ -44,6 +44,6 @@
   },
   
   "include": [
-    "./code/day5/day5_oops.ts"
+    "./code/day6/day6_2.ts"
   ]
 }
